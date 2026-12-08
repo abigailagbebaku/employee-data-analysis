@@ -25,3 +25,7 @@ An interactive Excel dashboard presenting key employee data insights in a clear 
 - 5. Bonus Distribution by Ethnicity and Gender: examines total employee bonuses across different ethnic groups, broken down by gender
 ## **DASHBOARD VISUALISATION**
 The dashboard uses Pivot Tables, pie charts and Column charts to represnet workforce demographics, salary compatisions and bonus distribution in an interactive and understandable format/
+
+## PROJECT DASHBOARD
+
+![Employee Dashboard](employee-dashboard.png)
