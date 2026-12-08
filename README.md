@@ -29,3 +29,8 @@ The dashboard uses Pivot Tables, pie charts and Column charts to represnet workf
 ## PROJECT DASHBOARD
 
 ![Employee Dashboard](employee-dashboard.png)
+
+## PROJECT WORKBOOK
+
+The Excel Workbook used for this analysis is available below. It contains the dataset, Data preparation and analysis carried out for this project.
+[Download the Employee Data Analysis Excel Workbook](AGBEBAKU%20ABIGAIL%20O.%20EMLOYEE%20DATA%20ANALYSIS%20EXCEL%20WORKBOOK.xlsx)  
